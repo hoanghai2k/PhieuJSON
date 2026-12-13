@@ -2,7 +2,7 @@
 // Mỗi lần phát hành bản mới (kể cả chỉ sửa index.html), tăng số phiên bản ở CACHE
 // để máy người dùng tự cập nhật và hiện thông báo.
 const PREFIX = 'tao-phieu-json-';
-const CACHE = PREFIX + 'v7';
+const CACHE = PREFIX + 'v8';
 const ASSETS = [
   './',
   './index.html',
