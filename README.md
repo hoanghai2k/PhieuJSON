@@ -51,6 +51,11 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 ✅ Xong! Biểu tượng PhieuJSON sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
 
+> 📖 **Xem minh họa chi tiết cài đặt PWA với hình ảnh/video tại tài liệu chính thức:**<br>
+> [🪟 Windows](https://web.dev/learn/pwa/installation?hl=vi#desktop_installation)<br>
+> [🤖 Android](https://web.dev/learn/pwa/installation?hl=vi#android_installation)<br>
+> [📱 iOS & iPadOS](https://web.dev/learn/pwa/installation?hl=vi#ios_and_ipados_installation)
+
 ---
 
 ## Cập nhật phiên bản mới
