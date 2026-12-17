@@ -51,18 +51,25 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 ✅ Xong! Biểu tượng PhieuJSON sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
 
-📖 **Xem minh họa chi tiết cài đặt PWA với hình ảnh/video tại tài liệu chính thức:**<br>
-[🪟 Windows & macOS](https://web.dev/learn/pwa/installation?hl=vi#desktop_installation)<br>
-[🤖 Android](https://web.dev/learn/pwa/installation?hl=vi#android_installation)<br>
-[📱 iOS & iPadOS](https://web.dev/learn/pwa/installation?hl=vi#ios_and_ipados_installation)
+📸 **Xem hình ảnh minh họa cài đặt PWA:**
 
-📸 **Hình ảnh minh họa:**
+**📱 Hướng dẫn chung cho điện thoại:**
+![Hướng dẫn chung cài PWA trên điện thoại](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-phone.png)
 
 **🤖 Android:**
-![Hướng dẫn cài PWA trên Android](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-android.jpg)
+![Hướng dẫn cài PWA trên Android](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-android.png)
 
 **📱 iOS & iPadOS:**
-![Hướng dẫn cài PWA trên iOS](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-ios.jpg)
+![Hướng dẫn cài PWA trên iOS](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-ios.png)
+
+**🍎 macOS:**
+![Hướng dẫn cài PWA trên macOS](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac1.png)
+![Hướng dẫn cài PWA trên macOS](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac2.png)
+
+**🪟 Windows:**
+![Hướng dẫn cài PWA trên Windows](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win1.png)
+![Hướng dẫn cài PWA trên Windows](https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win2.png)
+
 
 ---
 
