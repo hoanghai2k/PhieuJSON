@@ -79,7 +79,7 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 <p align="center">
   <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win1.png" alt="Hướng dẫn cài PWA trên Windows" width="700">
   <br>
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win2.png" alt="Hướng dẫn cài PWA trên Windows" width="700">
+  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win2.png" alt="Hướng dẫn cài PWA trên Windows" width="500">
 </p>
 
 
