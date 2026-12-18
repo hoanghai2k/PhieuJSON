@@ -55,7 +55,7 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 **📱 Hướng dẫn chung cho điện thoại:**
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-phone.png" alt="Hướng dẫn chung cài PWA trên điện thoại" width="100">
+  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-phone.png" alt="Hướng dẫn chung cài PWA trên điện thoại" width="500">
 </p>
 
 **🤖 Android:**
@@ -65,19 +65,19 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 **📱 iOS & iPadOS:**
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="700">
+  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="500">
 </p>
 
 **🍎 macOS:**
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac1.png" alt="Hướng dẫn cài PWA trên macOS" width="700">
+  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac1.png" alt="Hướng dẫn cài PWA trên macOS" width="500">
   <br>
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac2.png" alt="Hướng dẫn cài PWA trên macOS" width="700">
+  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac2.png" alt="Hướng dẫn cài PWA trên macOS" width="500">
 </p>
 
 **🪟 Windows:**
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win1.png" alt="Hướng dẫn cài PWA trên Windows" width="700">
+  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win1.png" alt="Hướng dẫn cài PWA trên Windows" width="500">
   <br>
   <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win2.png" alt="Hướng dẫn cài PWA trên Windows" width="500">
 </p>
