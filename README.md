@@ -55,7 +55,7 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 **📱 Hướng dẫn chung cho điện thoại:**
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-phone.png" alt="Hướng dẫn chung cài PWA trên điện thoại" width="500">
+  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-phone.png" alt="Hướng dẫn chung cài PWA trên điện thoại" width="100">
 </p>
 
 **🤖 Android:**
