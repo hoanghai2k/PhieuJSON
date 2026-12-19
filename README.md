@@ -25,52 +25,47 @@
 
 Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy theo thiết bị của mình:
 
-### 1.1. Cách 1: Tải file cài đặt trực tiếp *(Khuyến nghị cho Android & Windows)*
+### 1.1. Cách 1: Tải file cài đặt trực tiếp (Khuyến nghị cho Android & Windows)
 > ✅ **Ưu điểm:** Cài đặt nhanh, dùng ngay không cần trình duyệt, hoạt động hoàn toàn độc lập
 
 | STT | Hệ điều hành | Link tải phiên bản mới nhất |
 |-----|--------------|-----------------------------|
-| 1 | 🤖 Android | <a href="https://github.com/hoanghai2k/PhieuJSON/releases/latest/download/PhieuJSON.apk">Tải PhieuJSON.apk</a> |
-| 2 | 🪟 Windows | <a href="https://github.com/hoanghai2k/PhieuJSON/releases/latest/download/PhieuJSON.msi">Tải PhieuJSON.msi</a> |
+| 1 | 🤖 Android | <a href="https://github.com/hoanghai2k/ScanTN/releases/latest/download/ScanTN.apk">Tải ScanTN.apk</a> |
+| 2 | 🪟 Windows | <a href="https://github.com/hoanghai2k/ScanTN/releases/latest/download/ScanTN.msi">Tải ScanTN.msi</a> |
 
 > 💡 **Lưu ý khi cài đặt:**
 > - **Android:** Sau khi tải xong, mở file `.apk` → cho phép trình duyệt/quản lý file cài ứng dụng từ nguồn không xác định → tiến hành cài đặt
 > - **Windows:** Nhấp đúp file `.msi` → làm theo các bước trình cài đặt. Nếu Windows SmartScreen cảnh báo, chọn **Thông tin thêm** → **Vẫn chạy** — ứng dụng hoàn toàn an toàn
 
+📸 **Xem hình ảnh minh họa cài đặt .APK và .MSI:**
+<p align="center">
+<img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/scan-apk.png" alt="Hướng dẫn cài đặt APK trên Android" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/scan-msi.png" alt="Hướng dẫn cài đặt MSI trên Windows" width="500">
+</p>
+
 ---
 
 ### 1.2. Cách 2: Cài đặt dưới dạng Ứng dụng Web (PWA)
-> Không cần tải, không cần cửa hàng — thêm ra màn hình là dùng ngay!
+> Hoạt động giống ứng dụng thật, không cần qua cửa hàng ứng dụng
 
 | STT | Thiết bị | Cách thực hiện |
 |-----|----------|----------------|
-| 1 | 🤖 Android | Mở link chính bằng **Chrome** → nhấn ⋮ trên góc trên bên phải → **Thêm vào màn hình chính** → Xác nhận |
-| 2 | 📱 iOS | ⚠️ **Bắt buộc dùng Safari** → Mở link chính → nhấn nút **Chia sẻ** ở dưới → **Thêm vào Màn hình chính** → Nhấn **Thêm** |
-| 3 | 🪟 Windows | Mở link chính bằng **Edge** hoặc **Chrome** → nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** → Nhấn **Cài đặt** |
-| 4 | 🍎 macOS | Khuyến nghị dùng Safari: Vào menu **Tệp** → **Thêm vào Dock**<br>Hoặc dùng Chrome/Edge: nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** |
+| 1 | 📱 iOS | ⚠️ **Bắt buộc dùng Safari** → Mở link chính → nhấn nút **Chia sẻ** ở dưới → **Thêm vào Màn hình chính** → Nhấn **Thêm** |
+| 2 | 🍎 macOS | Khuyến nghị dùng Safari: Vào menu **Tệp** → **Thêm vào Dock**<br>Hoặc dùng Chrome/Edge: nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt ScanTN** |
+| 3 | 🤖 Android | Mở link chính bằng **Chrome** → nhấn ⋮ trên góc trên bên phải → **Thêm vào màn hình chính** → Xác nhận |
+| 4 | 🪟 Windows | Mở link chính bằng **Edge** hoặc **Chrome** → nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt ScanTN** → Nhấn **Cài đặt** |
 
-✅ Xong! Biểu tượng PhieuJSON sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
+✅ Xong! Biểu tượng ScanTN sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
+
 
 📸 **Xem hình ảnh minh họa cài đặt PWA:**
-
-**📱 Hướng dẫn chung cho điện thoại:**
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-phone.png" alt="Hướng dẫn chung cài PWA trên điện thoại" width="450">
+<img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/scan-pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/scan-pwa-mac.png" alt="Hướng dẫn cài PWA trên macOS" width="500">
+</p><p align="center">
+<img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/scan-pwa-android.png" alt="Hướng dẫn cài PWA trên Android" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/scan-pwa-win.png" alt="Hướng dẫn cài PWA trên Windows" width="500">
 </p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-android.png" alt="Hướng dẫn cài PWA trên Android" width="347"><img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="420">
-</p>
-
-**🍎 macOS:**
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac1.png" alt="Hướng dẫn cài PWA trên macOS" width="450"><img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac2.png" alt="Hướng dẫn cài PWA trên macOS" width="260">
-</p>
-
-**🪟 Windows:**
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win1.png" alt="Hướng dẫn cài PWA trên Windows" width="450"><img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win2.png" alt="Hướng dẫn cài PWA trên Windows" width="300">
-</p>
-
 
 ---
 
