@@ -37,6 +37,12 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 > - **Android:** Sau khi tải xong, mở file `.apk` → cho phép trình duyệt/quản lý file cài ứng dụng từ nguồn không xác định → tiến hành cài đặt
 > - **Windows:** Nhấp đúp file `.msi` → làm theo các bước trình cài đặt. Nếu Windows SmartScreen cảnh báo, chọn **Thông tin thêm** → **Vẫn chạy** — ứng dụng hoàn toàn an toàn
 
+📸 **Xem hình ảnh minh họa cài đặt .APK va .MSI:**
+<p align="center">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-apk.png" alt="Hướng dẫn cài đặt APK trên Android" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-msi.png" alt="Hướng dẫn cài đặt MSI trên Windows" width="500">
+</p>
+
 ---
 
 ### 1.2. Cách 2: Cài đặt dưới dạng Ứng dụng Web (PWA)
@@ -44,33 +50,21 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 | STT | Thiết bị | Cách thực hiện |
 |-----|----------|----------------|
-| 1 | 🤖 Android | Mở link chính bằng **Chrome** → nhấn ⋮ trên góc trên bên phải → **Thêm vào màn hình chính** → Xác nhận |
-| 2 | 📱 iOS | ⚠️ **Bắt buộc dùng Safari** → Mở link chính → nhấn nút **Chia sẻ** ở dưới → **Thêm vào Màn hình chính** → Nhấn **Thêm** |
-| 3 | 🪟 Windows | Mở link chính bằng **Edge** hoặc **Chrome** → nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** → Nhấn **Cài đặt** |
-| 4 | 🍎 macOS | Khuyến nghị dùng Safari: Vào menu **Tệp** → **Thêm vào Dock**<br>Hoặc dùng Chrome/Edge: nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** |
+| 1 | 📱 iOS | ⚠️ **Bắt buộc dùng Safari** → Mở link chính → nhấn nút **Chia sẻ** ở dưới → **Thêm vào Màn hình chính** → Nhấn **Thêm** |
+| 2 | 🍎 macOS | Khuyến nghị dùng Safari: Vào menu **Tệp** → **Thêm vào Dock**<br>Hoặc dùng Chrome/Edge: nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** |
+| 3 | 🤖 Android | Mở link chính bằng **Chrome** → nhấn ⋮ trên góc trên bên phải → **Thêm vào màn hình chính** → Xác nhận |
+| 4 | 🪟 Windows | Mở link chính bằng **Edge** hoặc **Chrome** → nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** → Nhấn **Cài đặt** |
 
 ✅ Xong! Biểu tượng PhieuJSON sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
 
 📸 **Xem hình ảnh minh họa cài đặt PWA:**
-
-**📱 Hướng dẫn chung cho điện thoại:**
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-phone.png" alt="Hướng dẫn chung cài PWA trên điện thoại" width="450">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-macos.png" alt="Hướng dẫn cài PWA trên macOS" width="500">
+</p><p align="center">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-android.png" alt="Hướng dẫn cài PWA trên Android" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-win.png" alt="Hướng dẫn cài PWA trên Windows" width="500">
 </p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-android.png" alt="Hướng dẫn cài PWA trên Android" width="347"><img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="420">
-</p>
-
-**🍎 macOS:**
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac1.png" alt="Hướng dẫn cài PWA trên macOS" width="450"><img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-mac2.png" alt="Hướng dẫn cài PWA trên macOS" width="260">
-</p>
-
-**🪟 Windows:**
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win1.png" alt="Hướng dẫn cài PWA trên Windows" width="450"><img src="https://raw.githubusercontent.com/hoanghai2k/ScanTN/main/assets/pwa-win2.png" alt="Hướng dẫn cài PWA trên Windows" width="300">
-</p>
-
 
 ---
 
