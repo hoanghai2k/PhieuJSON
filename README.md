@@ -6,7 +6,7 @@
   Công cụ hỗ trợ tạo phiếu mẫu (*.json) cho phần mềm ScanTN — <b>NHANH CHÓNG, CHÍNH XÁC</b> và hoàn toàn <b>MIỄN PHÍ</b>.
 </p>
 <p align="center">
-  🔗 Trang web chính: <a href="https://hoanghai2k.github.io/PhieuJSON/">hoanghai2k.github.io/PhieuJSON</a>
+  🔗 Link web PhieuJSON: <a href="https://hoanghai2k.github.io/PhieuJSON/">hoanghai2k.github.io/PhieuJSON</a>
 </p>
 
 ---
@@ -28,14 +28,14 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 ### 1.1. Cách 1: Tải file cài đặt trực tiếp *(Khuyến nghị cho Android & Windows)*
 > ✅ **Ưu điểm:** Cài đặt nhanh, dùng ngay không cần trình duyệt, hoạt động hoàn toàn độc lập
 
+<div align="center">
+  
 | STT | Hệ điều hành | Link tải phiên bản mới nhất |
 |-----|--------------|-----------------------------|
 | 1 | 🤖 Android | <a href="https://github.com/hoanghai2k/PhieuJSON/releases/latest/download/PhieuJSON.apk">Tải PhieuJSON.apk</a> |
 | 2 | 🪟 Windows | <a href="https://github.com/hoanghai2k/PhieuJSON/releases/latest/download/PhieuJSON.msi">Tải PhieuJSON.msi</a> |
 
-> 💡 **Lưu ý khi cài đặt:**
-> - **Android:** Sau khi tải xong, mở file `.apk` → cho phép trình duyệt/quản lý file cài ứng dụng từ nguồn không xác định → tiến hành cài đặt
-> - **Windows:** Nhấp đúp file `.msi` → làm theo các bước trình cài đặt. Nếu Windows SmartScreen cảnh báo, chọn **Thông tin thêm** → **Vẫn chạy** — ứng dụng hoàn toàn an toàn
+</div>
 
 📸 **Xem hình ảnh minh họa cài đặt .APK va .MSI:**
 <p align="center">
@@ -48,15 +48,6 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 ### 1.2. Cách 2: Cài đặt dưới dạng Ứng dụng Web (PWA)
 > Không cần tải, không cần cửa hàng — thêm ra màn hình là dùng ngay!
 
-| STT | Thiết bị | Cách thực hiện |
-|-----|----------|----------------|
-| 1 | 📱 iOS | ⚠️ **Bắt buộc dùng Safari** → Mở link chính → nhấn nút **Chia sẻ** ở dưới → **Thêm vào Màn hình chính** → Nhấn **Thêm** |
-| 2 | 🍎 macOS | Khuyến nghị dùng Safari: Vào menu **Tệp** → **Thêm vào Dock**<br>Hoặc dùng Chrome/Edge: nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** |
-| 3 | 🤖 Android | Mở link chính bằng **Chrome** → nhấn ⋮ trên góc trên bên phải → **Thêm vào màn hình chính** → Xác nhận |
-| 4 | 🪟 Windows | Mở link chính bằng **Edge** hoặc **Chrome** → nhấn biểu tượng cài đặt trên thanh địa chỉ → **Cài đặt PhieuJSON** → Nhấn **Cài đặt** |
-
-✅ Xong! Biểu tượng PhieuJSON sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
-
 📸 **Xem hình ảnh minh họa cài đặt PWA:**
 <p align="center">
 <img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="500">
@@ -65,6 +56,8 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 <img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-android.png" alt="Hướng dẫn cài PWA trên Android" width="500">
 <img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-win.png" alt="Hướng dẫn cài PWA trên Windows" width="500">
 </p>
+
+✅ Xong! Biểu tượng PhieuJSON sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
 
 ---
 
@@ -91,10 +84,10 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 ## Hỗ trợ dự án
 Nếu bạn thấy dự án hữu ích và muốn hỗ trợ phát triển, bạn có thể ủng hộ qua các kênh sau:
 
-| STT | Phương thức | Thông tin tài khoản |
-|-----|-------------|---------------------|
-| 1 | 🏦 Ngân hàng Quân đội (MB) | Số tài khoản: **2300119889007**<br>Tên chủ tài khoản: **HOANG THUONG HAI** |
-| 2 | 💳 MoMo | Số điện thoại: **0987942914**<br>Tên: **HOANG THUONG HAI** |
+<p align="center">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MB.png" alt="Mời tác giả cafe" width="250">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MoMo.png" alt="Mời tác giả cafe" width="250">
+</p>
 
 Mọi đóng góp đều rất được trân trọng ❤️ Cảm ơn bạn đã sử dụng PhieuJSON!
 
