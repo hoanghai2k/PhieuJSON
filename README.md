@@ -85,8 +85,8 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 <p align="center">Nếu bạn thấy dự án hữu ích và muốn hỗ trợ phát triển, bạn có thể ủng hộ qua các kênh sau:</p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MB.png" alt="Mời tác giả cafe" width="500">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MoMo.png" alt="Mời tác giả cafe" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MB.png" alt="Mời tác giả cafe" width="300">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MoMo.png" alt="Mời tác giả cafe" width="300">
 </p>
 
 <p align="center">Mọi đóng góp đều rất được trân trọng ❤️ Cảm ơn bạn đã sử dụng PhieuJSON!</p>
