@@ -39,8 +39,8 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 📸 **Xem hình ảnh minh họa cài đặt .APK va .MSI:**
 <p align="center">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-apk.png" alt="Hướng dẫn cài đặt APK trên Android" width="500">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-msi.png" alt="Hướng dẫn cài đặt MSI trên Windows" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-apk.png" alt="Hướng dẫn cài đặt APK trên Android" width="700">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-msi.png" alt="Hướng dẫn cài đặt MSI trên Windows" width="700">
 </p>
 
 ---
@@ -50,11 +50,11 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 
 📸 **Xem hình ảnh minh họa cài đặt PWA:**
 <p align="center">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="500">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-macos.png" alt="Hướng dẫn cài PWA trên macOS" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-ios.png" alt="Hướng dẫn cài PWA trên iOS" width="700">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-macos.png" alt="Hướng dẫn cài PWA trên macOS" width="700">
 </p><p align="center">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-android.png" alt="Hướng dẫn cài PWA trên Android" width="500">
-<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-win.png" alt="Hướng dẫn cài PWA trên Windows" width="500">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-android.png" alt="Hướng dẫn cài PWA trên Android" width="700">
+<img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/phieu-pwa-win.png" alt="Hướng dẫn cài PWA trên Windows" width="700">
 </p>
 
 ✅ Xong! Biểu tượng PhieuJSON sẽ xuất hiện trên màn hình chính / màn hình nền — mở và sử dụng bất kỳ lúc nào.
