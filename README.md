@@ -82,7 +82,7 @@ Bạn có thể chọn **một trong hai cách** cài đặt dưới đây tùy 
 ---
 
 ## Hỗ trợ dự án
-Nếu bạn thấy dự án hữu ích và muốn hỗ trợ phát triển, bạn có thể ủng hộ qua các kênh sau:
+<p align="center">Nếu bạn thấy dự án hữu ích và muốn hỗ trợ phát triển, bạn có thể ủng hộ qua các kênh sau:</p>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MB.png" alt="Mời tác giả cafe" width="250">
