@@ -89,7 +89,7 @@ Nếu bạn thấy dự án hữu ích và muốn hỗ trợ phát triển, bạ
 <img src="https://raw.githubusercontent.com/hoanghai2k/PhieuJSON/main/assets/QR_MoMo.png" alt="Mời tác giả cafe" width="250">
 </p>
 
-Mọi đóng góp đều rất được trân trọng ❤️ Cảm ơn bạn đã sử dụng PhieuJSON!
+<p align="center">Mọi đóng góp đều rất được trân trọng ❤️ Cảm ơn bạn đã sử dụng PhieuJSON!</p>
 
 ---
 
