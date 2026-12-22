@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Công cụ tạo phiếu mẫu (*.json)</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="PhieuJSON">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <meta name="theme-color" content="#3b68c2">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <img src="assets/icon.png" alt="">
+    <div class="app-title"><h1>Công cụ tạo phiếu mẫu (*.json)</h1><div class="app-ver" id="appVer"></div></div>
+    <button type="button" class="btn-gear" onclick="setDlg.showModal()" title="Cài đặt" aria-label="Cài đặt"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+    <button type="button" class="btn-cafe" onclick="cafeDlg.showModal()"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1a3 3 0 0 1 0 6h-1M7 3v3M11 3v3M15 3v3"/></svg> Mời tác giả cafe</button>
+</header>
+
+  <div class="container">
+    <div class="panel panel-left">
+      <div class="toolbar">
+        <input type="file" id="uploadImg" accept="image/*,application/pdf,.pdf" style="display:none" onchange="loadImage(event)">
+        <input type="file" id="uploadJson" accept=".json,application/json" style="display:none" onchange="loadConfigFile(event)">
+        <div class="tool-group"><strong>1. Mở phiếu</strong><div>
+          <button class="btn-primary" onclick="document.getElementById('uploadImg').click()" title="Chọn ảnh (PNG, JPG...) hoặc file PDF">📂 Tải ảnh / PDF phiếu mẫu</button>
+          <button class="btn-purple" onclick="document.getElementById('uploadJson').click()" title="Mở lại file .json đã xuất để chỉnh sửa tiếp (ảnh/PDF + các vùng)">📥 Tải lại file .json</button>
+        </div></div>
+        <div class="tool-group"><strong>2. Tạo vùng</strong><div>
+          <button class="btn-primary" id="btnAuto" onclick="autoSuggest()" disabled title="Tự dò các ô tròn trên phiếu trắng và tạo sẵn tất cả vùng">✨ Tự động gợi ý vùng</button>
+          <button class="btn-warning" id="btnStartDraw" onclick="startDrawing()" disabled>✏️ Bắt đầu khoanh vùng</button>
+          <button class="btn-success" onclick="confirmRegion()" id="btnConfirm" disabled>✅ Xác nhận vùng</button>
+          <button class="btn-secondary" onclick="cancelDrawing()" id="btnCancel" disabled>↩️ Hủy</button>
+        </div></div>
+        <div class="tool-group"><strong>3. Chỉnh sửa</strong><div>
+          <button class="btn-secondary" id="btnUndo" onclick="undo()" disabled title="Hoàn tác (Ctrl+Z)">↶ Hoàn tác</button>
+          <button class="btn-secondary" id="btnCopy" onclick="copySelected()" disabled title="Sao chép các vùng đang chọn (Ctrl+C)">📋 Sao chép</button>
+          <button class="btn-secondary" id="btnPaste" onclick="pasteRegions(null)" disabled title="Dán các vùng đã sao chép (Ctrl+V dán tại vị trí con trỏ)">📌 Dán</button>
+          <button class="btn-purple" onclick="renameAllRegions()" title="Đánh lại tên (và số câu) của tất cả vùng theo từng phần, theo thứ tự trên phiếu: trên→dưới, trái→phải">🔄 Đánh tên lại tự động</button>
+          <button class="btn-danger" onclick="clearAllRegions()">🗑️ Xóa tất cả</button>
+        </div></div>
+      </div>
+
+      <div class="bubble-bar">
+        <label title="Vẽ vòng tròn nét đứt tại mỗi ô để so với ô tròn trên phiếu"><input type="checkbox" id="showBubbles" checked onchange="redraw()"> ⭕ Hiện vòng tròn nét đứt</label>
+        <label title="Hiện vòng tròn cho tất cả vùng, không chỉ vùng đang chọn"><input type="checkbox" id="bubblesAll" checked onchange="redraw()"> Mọi vùng</label>
+        <label>Bán kính:
+          <input type="range" id="bubbleRange" min="2" max="60" step="0.5" value="10" oninput="setBubbleR(this.value)">
+          <input type="number" id="bubbleNum" min="1" max="200" step="0.5" value="10" oninput="setBubbleR(this.value)"> px
+        </label>
+        <button class="btn-secondary" type="button" onclick="fitBubbleR()" title="Đặt bán kính bằng ~38% cạnh nhỏ của một ô trong vùng đang chọn">📐 Vừa theo ô</button>
+      </div>
+      <div class="bubble-bar">
+        <label>📏 Đường dóng:
+          <select id="guideMode" onchange="onGuideMode()" style="width:auto; padding:4px 6px;">
+            <option value="off">Tắt</option>
+            <option value="h">Kẻ ngang (cạnh trên · giữa · cạnh dưới)</option>
+            <option value="v">Kẻ dọc (cạnh trái · giữa · cạnh phải)</option>
+            <option value="both">Ngang + Dọc</option>
+          </select>
+        </label>
+        <button class="btn-secondary" type="button" onclick="pinGuides(true)" title="Lấy 3 đường từ vùng đang chọn (hoặc vùng vừa lưu)">📌 Lấy từ vùng đang chọn</button>
+        <label title="Khi kéo hoặc dán vùng, cạnh/tâm vùng tự hút vào đường dóng"><input type="checkbox" id="guideSnap" checked> 🧲 Tự hút vào đường</label>
+      </div>
+      <div class="zoom-bar">
+        <span>🔍 Thu phóng:</span>
+        <button class="btn-secondary" type="button" onclick="zoomBy(1/1.25)" title="Thu nhỏ">➖</button>
+        <span class="zoom-val" id="zoomVal">100%</span>
+        <button class="btn-secondary" type="button" onclick="zoomBy(1.25)" title="Phóng to">➕</button>
+        <button class="btn-secondary" type="button" onclick="zoomActual()" title="Hiện kích thước thật (100%)">1:1</button>
+        <button class="btn-secondary" type="button" onclick="zoomFit('width')" title="Vừa chiều ngang khung">↔ Vừa ngang</button>
+        <button class="btn-secondary" type="button" onclick="zoomFit('page')" title="Hiện cả trang trong khung">⛶ Vừa cả trang</button>
+        <span class="zoom-tip">🖱️ Lăn chuột = phóng/thu tại con trỏ · Giữ chuột trái vào vùng trống (hoặc giữ chuột giữa / phím Space) để kéo ảnh · Ctrl/Shift + kéo = khung chọn nhiều vùng</span>
+      </div>
+      <div class="canvas-wrapper" id="canvasWrapper">
+        <canvas id="mainCanvas"></canvas>
+        <div class="region-popup" id="regionPopup">
+          <div class="rp-head">
+            <span class="rp-order" id="rpOrder">Vùng #1</span>
+            <button class="rp-close" onclick="hidePopup()" title="Đóng">×</button>
+          </div>
+          <div class="rp-name" id="rpName"></div>
+          <div class="rp-meta" id="rpMeta"></div>
+          <div class="rp-actions">
+            <button class="btn-primary" onclick="popupEdit()">✏️ Sửa</button>
+            <button class="btn-danger" onclick="popupDelete()">🗑️ Xóa</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="region-bar">
+        📌 Đã có <strong id="regionCount">0</strong> vùng &nbsp;·&nbsp; <small id="selInfo"></small>
+      </div>
+    </div>
+
+    <div class="splitter" id="splitter" title="Kéo để rộng/hẹp giữa vùng hiển thị phiếu và thông tin phiếu"></div>
+
+    <div class="panel panel-right" id="panelRight">
+      <div class="form-section">
+        <h3>📝 Thông tin Vùng</h3>
+        
+        <div class="form-group">
+          <label>Loại vùng:</label>
+          <select id="zoneType" onchange="updatePreset()">
+            <option value="">-- Chọn loại vùng --</option>
+            <option value="digits">🔢 Số báo danh / Mã đề — Lưới số</option>
+            <option value="choices">🔤 Phần I — Nhiều lựa chọn (A,B,C,D)</option>
+            <option value="yesno">✅ Phần II — Đúng/Sai (a,b,c,d)</option>
+            <option value="decimal">🔢 Phần III — Giá trị số (có dấu âm & thập phân)</option>
+            <option value="custom">⚙️ Tùy chỉnh</option>
+          </select>
+          <div id="typeHint" class="type-desc"></div>
+          <div id="editHint" class="edit-hint" style="display:none;">
+            💡 <strong>Điều chỉnh khung:</strong><br>
+            ├ ⬜ <strong>Ô vuông ở tâm</strong>: bấm vào rồi dùng mũi tên (→ rộng thêm, ← hẹp bớt, ↑ cao thêm, ↓ thấp bớt) hoặc kéo chuột = mở rộng/thu hẹp <strong>đều 2 bên</strong>, tâm giữ nguyên<br>
+            ├ Kéo cạnh/góc → cạnh đối diện cũng dịch tương ứng (đối xứng quanh tâm)<br>
+            ├ Cạnh trên/dưới → Kéo lên/xuống = thay đổi chiều cao<br>
+            ├ Cạnh trái/phải → Kéo trái/phải = thay đổi chiều rộng<br>
+            ├ 4 góc → Kéo chéo = thay đổi cả rộng & cao<br>
+            ├ Bên trong khung → Kéo = di chuyển toàn bộ khung<br>
+            └ ⌨️ <strong>Nhấn chuột vào 1 cạnh/góc</strong> (cạnh đó đổi màu cam) → dùng <strong>4 phím mũi tên</strong> để nhích 1 điểm ảnh (giữ <strong>Shift</strong> = 10 điểm ảnh). Nhấn vào trong khung rồi dùng mũi tên = dịch cả khung
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Tên vùng:</label>
+          <div style="display:flex; gap:6px;">
+            <input type="text" id="zoneName" placeholder="VD: Số báo danh, Phần I Câu 1-10..." style="flex:1; min-width:0;">
+            <select id="zoneNameQuick" onchange="applyNameQuick()" style="flex:0 0 42%; min-width:0;">
+              <option value="">-- Chọn nhanh --</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group" style="display:flex; gap:10px;">
+          <div style="flex:1;">
+            <label>Số hàng:</label>
+            <input type="number" id="zoneRows" value="10" min="1">
+          </div>
+          <div style="flex:1;">
+            <label>Số cột:</label>
+            <input type="number" id="zoneCols" value="4" min="1">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Nhãn hàng:</label>
+          <input type="text" id="zoneRowLabels" placeholder="Để trống = tự động">
+        </div>
+
+        <div class="form-group">
+          <label>Nhãn cột:</label>
+          <input type="text" id="zoneColLabels" placeholder="Để trống = tự động">
+        </div>
+
+        <div class="form-group">
+          <label>Ngưỡng nhận diện (0,35 → 0,5):</label>
+          <input type="number" id="zoneThreshold" value="0.4" step="0.01">
+        </div>
+
+        <button class="btn-success" style="width:100%; margin-top:8px;" onclick="saveRegion()" id="btnSave" disabled>💾 Lưu thông tin vùng</button>
+      </div>
+
+      <div id="statusMsg" class="status"></div>
+      <div class="divider"></div>
+
+      <div class="form-section">
+        <h3>📤 Xuất File Cấu Hình</h3>
+        <div class="form-group">
+          <label>Tên phiếu:</label>
+          <input type="text" id="sheetName" placeholder="VD: phieu_40_cau">
+        </div>
+        <button class="btn-success" style="width:100%; font-size:15px; padding:10px;" onclick="exportConfig()">📥 Tải File .json</button>
+<p style="font-size:12px; color:#718096; margin-top:8px; line-height:1.5;">
+          💡 File .json chứa <strong>ảnh/PDF phiếu mẫu</strong> (trang đã chọn) + <strong>vị trí ô tròn + lưới</strong>, không chứa đáp án.<br>
+          Muốn sửa lại: bấm <strong>📥 Tải lại file .json</strong> → ảnh và các vùng hiện ra ngay.<br>
+          Module quét sẽ tự động căn chỉnh ảnh theo 4 ô vuông đen ở 4 góc phiếu.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ctx-menu" id="ctxMenu">
+    <div class="ctx-item" data-act="copy">📋 Sao chép <span>Ctrl+C</span></div>
+    <div class="ctx-item" data-act="paste">📌 Dán tại đây <span>Ctrl+V</span></div>
+    <div class="ctx-sep"></div>
+    <div class="ctx-item" data-act="edit">✏️ Sửa thông tin</div>
+    <div class="ctx-item" data-act="delete">🗑️ Xóa <span>Delete</span></div>
+    <div class="ctx-sep"></div>
+    <div class="ctx-item" data-act="all">☑️ Chọn tất cả <span>Ctrl+A</span></div>
+  </div>
+
+<dialog id="cafeDlg">
+    <button type="button" class="dlg-x" onclick="cafeDlg.close()" aria-label="Đóng">×</button>
+    <div class="cafe-grid">
+      <div>
+        <div class="cafe-head"><div class="cafe-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1a3 3 0 0 1 0 6h-1M7 3v3M11 3v3M15 3v3"/></svg></div><div><h2>Mời em một ly cà phê</h2><span>Lời nhắn từ em</span></div></div>
+        <p>Phần mềm này này giúp thầy cô tạo nhanh các mẫu phiếu trả lời mới (*.json) để nhập vào trong phần mềm ScanTN - Chấm thi trắc nghiệm.</p>
+        <p>Nếu phần mềm giúp ích được cho thầy cô, một ly cà phê sẽ là động lực lớn để em tiếp tục cải thiện.</p>
+        <p>Thầy cô cần hỗ trợ khi sử dụng, vui lòng nhắn Zalo cho em:<br><b>0987.942.914</b></p>
+        <p><b>Em xin chân thành cảm ơn thầy cô đã đồng hành cùng em! 💗</b></p>
+        <p class="cafe-small">Việc ủng hộ hoàn toàn tự nguyện, không ảnh hưởng đến quyền sử dụng phần mềm.</p>
+      </div>
+      <div>
+        <div class="qr-box"><img src="assets/qr-cafe.png" alt="Mã QR chuyển khoản" onerror="this.closest('.qr-box').style.display='none'"></div>
+        <p class="qr-note">Quét mã bằng ứng dụng ngân hàng bất kỳ · VietQR</p>
+        <div class="bank">
+          <div><span>Ngân hàng</span><b>Ngân hàng Quân đội (MB)</b></div>
+          <div><span>Chủ tài khoản</span><b>HOANG THUONG HAI</b></div>
+          <div><span>Số tài khoản</span><b>2300119889007</b><button type="button" data-copy="2300119889007">Chép</button></div>
+          <div><span>Nội dung CK</span><b>CAFE TAOPHIEU</b><button type="button" data-copy="CAFE DAODE">Chép</button></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="setDlg">
+    <button type="button" class="dlg-x" onclick="setDlg.close()" aria-label="Đóng">×</button>
+    <div class="set-body">
+      <h2>Cài đặt</h2>
+      <section><h3>1. Cỡ chữ</h3><div class="fs-row"><button type="button" data-fs="-10">A−</button><span id="fsVal">100%</span><button type="button" data-fs="10">A+</button></div></section>
+      <section><h3>2. Giao diện</h3><div class="radios"><label><input type="radio" name="theme" value="auto">Theo máy</label><label><input type="radio" name="theme" value="light">Sáng</label><label><input type="radio" name="theme" value="dark">Tối</label></div></section>
+      <section><h3>3. Màu nền app</h3><p>Chọn màu bằng bảng màu bên dưới. Chữ và viền sẽ tự đổi để dễ đọc.</p><div class="color-row"><input type="color" id="bgColor"> Bảng màu tuỳ chọn</div><button type="button" class="btn-reset" data-reset="bg">Về màu mặc định</button></section>
+      <section><h3>4. Màu tiêu đề và nút</h3><p>Đổi màu tiêu đề, nút bấm và các điểm nhấn. Nên chọn màu đậm để chữ trắng đọc rõ.</p><div class="color-row"><input type="color" id="accentColor"> Bảng màu tuỳ chọn</div><button type="button" class="btn-reset" data-reset="accent">Về màu mặc định</button></section>
+      <section><div class="upd-row"><div><h3>5. Cập nhật</h3><p>Kiểm tra phiên bản mới của phần mềm</p></div><button type="button" id="btnCheckUpd" class="btn-primary">Kiểm tra</button></div><p id="updStatus" class="upd-status" role="status"></p></section>
+    </div>
+  </dialog>
+
+  <div id="updBar" role="status" hidden style="position:fixed; left:50%; bottom:20px; transform:translateX(-50%); z-index:2000; width:max-content; max-width:92vw; display:none; align-items:center; gap:12px; flex-wrap:wrap; padding:12px 18px; border-radius:10px; background:#1f2937; color:#fff; box-shadow:0 8px 24px rgba(0,0,0,.35); font-size:14px;">
+    <span id="updText"></span>
+    <button type="button" id="updNow" class="btn-primary">Cập nhật ngay</button>
+    <button type="button" id="updClose" class="btn-secondary">Để sau</button>
+  </div>
+  <script src="js/core.js"></script>
+  <script src="js/pdf-image.js"></script>
+  <script src="js/guides-rename.js"></script>
+  <script src="js/view.js"></script>
+  <script src="js/popup-json.js"></script>
+  <script src="js/regions-auto.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app-config.js"></script>
+  <script src="js/update.js"></script>
+<script src="js/pwa-install.js"></script>
+</body>
+</html>
